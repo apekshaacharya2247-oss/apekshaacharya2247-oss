@@ -78,13 +78,15 @@ Responsive personal portfolio showcasing projects and skills.
 Collection of modern web applications built using HTML, CSS, JavaScript, and React.
 
 ---
+
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=apekshaacharya2247-oss&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=apekshaacharya2247-oss&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apekshaacharya2247-oss&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apekshaacharya2247-oss&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -94,7 +96,7 @@ Collection of modern web applications built using HTML, CSS, JavaScript, and Rea
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=apekshaacharya2247-oss&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=apekshaacharya2247-oss&theme=tokyonight&hide_border=true"/>
 
 </div>
 
