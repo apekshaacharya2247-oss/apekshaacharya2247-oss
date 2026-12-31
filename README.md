@@ -2,7 +2,7 @@
 
 # Apeksha Acharya
 
-### Full Stack Developer | React.js • JavaScript • Python • SQL
+### Full Stack Developer | React.js • JavaScript • Java • SQL
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=F4A6C1&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Building+Real+World+Applications;Java+%7C+Python+%7C+JavaScript+%7C+SQL;Always+Learning+New+Technologies" />
 
