@@ -1,86 +1,120 @@
-<div align="center">
+ <div align="center">
 
 # Apeksha Acharya
 
-### Full Stack Developer | React.js • JavaScript • Java • SQL
+### Full Stack Java Developer | Java • React.js • JavaScript • MySQL
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=F4A6C1&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Building+Real+World+Applications;Java+%7C+Python+%7C+JavaScript+%7C+SQL;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=F4A6C1&center=true&vCenter=true&width=700&lines=Full+Stack+Java+Developer;Building+Real+World+Applications;Java+%7C+React.js+%7C+JavaScript+%7C+SQL;Always+Learning+New+Technologies" />
 
 </div>
 
+<div align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212744275-2d6f3b59-5c8f-4b87-bd77-fd6b8f0d2a49.gif" width="500">
-<p align="center">
-
+</div>
 
 ---
 
 ## About Me
 
-Computer Science student passionate about technology, problem-solving, and building innovative solutions.
+Computer Science Engineering student passionate about Full Stack Development, software engineering, and building practical web applications.
 
-- Full Stack Development
-- Responsive Web Applications
+- Full Stack Web Development
+- Java Application Development
+- Responsive Web Design
+- Database Management
 - Problem Solving
 - Continuous Learning
-- Modern Web Technologies
 
 ---
 
-## Skills
+## Technical Skills
 
-### Programming
+### Programming Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### Web Development
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Frontend Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### Backend Development
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Servlets](https://img.shields.io/badge/Java_Servlets-orange?style=for-the-badge)
+![JSP](https://img.shields.io/badge/JSP-blue?style=for-the-badge)
+![JDBC](https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
 
 ### Database
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Tools
+### Tools & Technologies
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
+![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+
+### Core Concepts
+
+- Object-Oriented Programming (OOP)
+- Data Structures and Algorithms
+- MVC Architecture
+- CRUD Operations
+- Database Connectivity
+- Responsive Web Design
+- REST API Integration
 
 ---
 
 ## Currently Learning
 
-- Advanced Data Structures
-- Full Stack Development
-- Machine Learning Concepts
 - Advanced Java
 - React.js
+- Full Stack Development
+- Data Structures and Algorithms
+- Machine Learning Concepts
 
 ---
 
 ## Featured Projects
 
-### Student Management System
-Full-stack application for managing student records, attendance, and academic information.
+### RentEase – Property Rental Management System
 
-### Focus Flow AI
-AI-powered productivity and task management platform.
+A Java-based web application for managing rental properties, property listings, and user interactions.
 
-### Portfolio Website
-Responsive personal portfolio showcasing projects and skills.
+**Technologies:** Java, Servlets, JSP, JDBC, MySQL, HTML, CSS, JavaScript.
 
-### Web Development Projects
-Collection of modern web applications built using HTML, CSS, JavaScript, and React.
+### Online Food Order System
+
+A web-based food ordering application that allows users to explore restaurants, browse menus, and place food orders.
+
+**Technologies:** Java, Servlets, JSP, JDBC, MySQL, HTML, CSS.
+
+### FocusFlow AI
+
+An AI-powered productivity and task management platform designed to improve focus and organize daily activities.
+
+**Live Project:** https://focus-flow-ai-gray.vercel.app/
+
+### Text Language Translator
+
+A web application designed to translate text between different languages.
+
+**Technologies:** Web Technologies, API Integration.
 
 ---
 
-
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -92,7 +126,7 @@ Collection of modern web applications built using HTML, CSS, JavaScript, and Rea
 
 ---
 
-## 🔥 GitHub Streak
+## GitHub Streak
 
 <div align="center">
 
@@ -100,24 +134,20 @@ Collection of modern web applications built using HTML, CSS, JavaScript, and Rea
 
 </div>
 
-
 ---
 
 ## Connect With Me
 
-### GitHub
-https://github.com/apekshaacharya2247-oss
-
-### LinkedIn
-https://www.linkedin.com/in/apeksha-acharya-495161334
-
-### Email
-apekshaacharya2247@gmail.com
+- **GitHub:** https://github.com/apekshaacharya2247-oss
+- **LinkedIn:** https://www.linkedin.com/in/apeksha-acharya-495161334
+- **Email:** apekshaacharya2247@gmail.com
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my profile
+### Thanks for visiting my profile!
+
+⭐ Feel free to explore my repositories and connect with me.
 
 </div>
